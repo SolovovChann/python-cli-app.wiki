@@ -1,5 +1,3 @@
-# Python console app template
-
 A minimalistic template for console Python applications creating a project file structure and providing the basic expandable CLI.
 
 ## Usage
