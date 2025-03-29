@@ -1,5 +1,3 @@
-# CLI Usage
-
 To launch the CLI, enter the command:
 
 ```bash
