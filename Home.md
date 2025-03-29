@@ -2,7 +2,7 @@
 
 A minimalistic template for console Python applications creating a project file structure and providing the basic expandable CLI.
 
-## Использование
+## Usage
 
 Cloe the repo:
 
